@@ -27,7 +27,7 @@ export default function HeroSection() {
         <div className="flex justify-start md:justify-end lg:pl-13">
           <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary">
             <Image 
-              src="/profile.jpg" 
+              src="/Profile.jpg" 
               alt="Profile" 
               fill 
               style={{objectFit: "cover"}}
